@@ -1,0 +1,6 @@
+{
+  "$schema": "https://www.schemastore.org/prettierrc.json",
+  "semi": false,
+  "overrides": [],
+  "plugins": ["prettier-plugin-tailwindcss"]
+}

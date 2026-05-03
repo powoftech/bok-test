@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+.next/**
+out/**
+build/**
+next-env.d.ts
+
+**/src/components/ui
